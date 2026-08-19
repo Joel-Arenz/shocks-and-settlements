@@ -1,0 +1,34 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Data
+data/raw/*
+data/processed/*
+data/embeddings/*
+data/raw/item_1a_corpus.parquet
+data/raw/assets.parquet
+data/raw/lm_master_dictionary_2014.csv
+
+# Results
+results/figures/*
+results/tables/*
+results/tables/*.csv
+
+# Environment
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
